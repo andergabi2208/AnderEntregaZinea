@@ -1,0 +1,286 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\PelikulaEditorea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ZinemaApp\\Presentation\\Forms\\PelikulaEditorea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A769B849-3086-479F-B96B-B70FC23B8D6B}|ZinemaApp\\ZinemaApp.csproj|C:\\Users\\ander\\Desktop\\AnderEntregaCine\\zinemaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A769B849-3086-479F-B96B-B70FC23B8D6B}|ZinemaApp\\ZinemaApp.csproj|solutionrelative:zinemaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Infrastructure\\Data\\DBKonexioa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ZinemaApp\\Infrastructure\\Data\\DBKonexioa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Azpiegitura\\Loggera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Repoak\\PelikulaRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Repoak\\ErreserbaRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\AdminKudeaketa.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ZinemaApp\\Presentation\\Forms\\AdminKudeaketa.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\KudeaketaPanela.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ZinemaApp\\Presentation\\Forms\\KudeaketaPanela.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\KarteldegiaLeihoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ZinemaApp\\Presentation\\Forms\\KarteldegiaLeihoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\ErreserbaLeihoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ZinemaApp\\Presentation\\Forms\\ErreserbaLeihoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Infrastructure\\Audit\\MugimenduFitxategia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ZinemaApp\\Infrastructure\\Audit\\MugimenduFitxategia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Application\\Services\\PelikulenKudeatzailea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ZinemaApp\\Application\\Services\\PelikulenKudeatzailea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Application\\Services\\ErreserbenKudeatzailea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ZinemaApp\\Application\\Services\\ErreserbenKudeatzailea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Core\\Models\\Txartela.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ZinemaApp\\Core\\Models\\Txartela.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Core\\Models\\Pelikula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ZinemaApp\\Core\\Models\\Pelikula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Styling\\ItxuraSistema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ZinemaApp\\Presentation\\Styling\\ItxuraSistema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Infrastructure\\Database\\DatuBasea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ZinemaApp\\Infrastructure\\Database\\DatuBasea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PelikulaEditorea.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\PelikulaEditorea.cs",
+              "RelativeDocumentMoniker": "ZinemaApp\\Presentation\\Forms\\PelikulaEditorea.cs",
+              "ToolTip": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\PelikulaEditorea.cs",
+              "RelativeToolTip": "ZinemaApp\\Presentation\\Forms\\PelikulaEditorea.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:45:44.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KudeaketaPanela.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\KudeaketaPanela.cs",
+              "RelativeDocumentMoniker": "ZinemaApp\\Presentation\\Forms\\KudeaketaPanela.cs",
+              "ToolTip": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\KudeaketaPanela.cs",
+              "RelativeToolTip": "ZinemaApp\\Presentation\\Forms\\KudeaketaPanela.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:45:38.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "KarteldegiaLeihoa.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\KarteldegiaLeihoa.cs",
+              "RelativeDocumentMoniker": "ZinemaApp\\Presentation\\Forms\\KarteldegiaLeihoa.cs",
+              "ToolTip": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\KarteldegiaLeihoa.cs",
+              "RelativeToolTip": "ZinemaApp\\Presentation\\Forms\\KarteldegiaLeihoa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:45:32.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ErreserbaLeihoa.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\ErreserbaLeihoa.cs",
+              "RelativeDocumentMoniker": "ZinemaApp\\Presentation\\Forms\\ErreserbaLeihoa.cs",
+              "ToolTip": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\ErreserbaLeihoa.cs",
+              "RelativeToolTip": "ZinemaApp\\Presentation\\Forms\\ErreserbaLeihoa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:45:27.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MugimenduFitxategia.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Infrastructure\\Audit\\MugimenduFitxategia.cs",
+              "RelativeDocumentMoniker": "ZinemaApp\\Infrastructure\\Audit\\MugimenduFitxategia.cs",
+              "ToolTip": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Infrastructure\\Audit\\MugimenduFitxategia.cs",
+              "RelativeToolTip": "ZinemaApp\\Infrastructure\\Audit\\MugimenduFitxategia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:45:04.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PelikulenKudeatzailea.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Application\\Services\\PelikulenKudeatzailea.cs",
+              "RelativeDocumentMoniker": "ZinemaApp\\Application\\Services\\PelikulenKudeatzailea.cs",
+              "ToolTip": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Application\\Services\\PelikulenKudeatzailea.cs",
+              "RelativeToolTip": "ZinemaApp\\Application\\Services\\PelikulenKudeatzailea.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:44:59.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ErreserbenKudeatzailea.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Application\\Services\\ErreserbenKudeatzailea.cs",
+              "RelativeDocumentMoniker": "ZinemaApp\\Application\\Services\\ErreserbenKudeatzailea.cs",
+              "ToolTip": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Application\\Services\\ErreserbenKudeatzailea.cs",
+              "RelativeToolTip": "ZinemaApp\\Application\\Services\\ErreserbenKudeatzailea.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:44:57.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Txartela.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Core\\Models\\Txartela.cs",
+              "RelativeDocumentMoniker": "ZinemaApp\\Core\\Models\\Txartela.cs",
+              "ToolTip": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Core\\Models\\Txartela.cs",
+              "RelativeToolTip": "ZinemaApp\\Core\\Models\\Txartela.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:44:51.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Pelikula.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Core\\Models\\Pelikula.cs",
+              "RelativeDocumentMoniker": "ZinemaApp\\Core\\Models\\Pelikula.cs",
+              "ToolTip": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Core\\Models\\Pelikula.cs",
+              "RelativeToolTip": "ZinemaApp\\Core\\Models\\Pelikula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:44:49.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Program.cs",
+              "RelativeDocumentMoniker": "ZinemaApp\\Program.cs",
+              "ToolTip": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Program.cs*",
+              "RelativeToolTip": "ZinemaApp\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:44:44.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ItxuraSistema.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Styling\\ItxuraSistema.cs",
+              "RelativeDocumentMoniker": "ZinemaApp\\Presentation\\Styling\\ItxuraSistema.cs",
+              "ToolTip": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Styling\\ItxuraSistema.cs",
+              "RelativeToolTip": "ZinemaApp\\Presentation\\Styling\\ItxuraSistema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:44:22.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DatuBasea.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Infrastructure\\Database\\DatuBasea.cs",
+              "RelativeDocumentMoniker": "ZinemaApp\\Infrastructure\\Database\\DatuBasea.cs",
+              "ToolTip": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Infrastructure\\Database\\DatuBasea.cs",
+              "RelativeToolTip": "ZinemaApp\\Infrastructure\\Database\\DatuBasea.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T10:43:51.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DBKonexioa.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Infrastructure\\Data\\DBKonexioa.cs",
+              "RelativeDocumentMoniker": "ZinemaApp\\Infrastructure\\Data\\DBKonexioa.cs",
+              "ToolTip": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Infrastructure\\Data\\DBKonexioa.cs",
+              "RelativeToolTip": "ZinemaApp\\Infrastructure\\Data\\DBKonexioa.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T14:59:22.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminKudeaketa.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\AdminKudeaketa.Designer.cs",
+              "RelativeDocumentMoniker": "ZinemaApp\\Presentation\\Forms\\AdminKudeaketa.Designer.cs",
+              "ToolTip": "C:\\Users\\ander\\Desktop\\AnderEntregaCine\\ZinemaApp\\Presentation\\Forms\\AdminKudeaketa.Designer.cs",
+              "RelativeToolTip": "ZinemaApp\\Presentation\\Forms\\AdminKudeaketa.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T14:52:30.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PelikulaRepo.cs",
+              "DocumentMoniker": "C:\\Users\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Repoak\\PelikulaRepo.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Repoak\\PelikulaRepo.cs",
+              "ToolTip": "C:\\Users\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Repoak\\PelikulaRepo.cs",
+              "RelativeToolTip": "..\\..\\..\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Repoak\\PelikulaRepo.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAQwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:57:59.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ErreserbaRepo.cs",
+              "DocumentMoniker": "C:\\Users\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Repoak\\ErreserbaRepo.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Repoak\\ErreserbaRepo.cs",
+              "ToolTip": "C:\\Users\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Repoak\\ErreserbaRepo.cs",
+              "RelativeToolTip": "..\\..\\..\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Repoak\\ErreserbaRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:57:58.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Loggera.cs",
+              "DocumentMoniker": "C:\\Users\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Azpiegitura\\Loggera.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Azpiegitura\\Loggera.cs",
+              "ToolTip": "C:\\Users\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Azpiegitura\\Loggera.cs",
+              "RelativeToolTip": "..\\..\\..\\aranz\\Desktop\\GOIERRI\\2MG\\AnderErrekuperaketaZinema\\ZinemaApp\\ZinemaApp\\Azpiegitura\\Loggera.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T10:56:43.681Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
