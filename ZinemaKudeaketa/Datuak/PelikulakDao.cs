@@ -32,7 +32,7 @@ namespace ZinemaKudeaketa.Datuak
 
         public void SoftDelete(int id, string izenburua)
         {
-            using (var db = DbKonexioa.Ireki())
+            using (var db = DBKonfig.Ireki())
             using (var cmd = new MySqlCommand("UPDATE pelikulak SET ezabatuta = 1 WHERE id = @id", db))
             {
                 cmd.Parameters.AddWithValue("@id", id);
@@ -44,7 +44,7 @@ namespace ZinemaKudeaketa.Datuak
 
         public void Berreskuratu(int id, string izenburua)
         {
-            using (var db = DbKonexioa.Ireki())
+            using (var db = DBKonfig.Ireki())
             using (var cmd = new MySqlCommand("UPDATE pelikulak SET ezabatuta = 0 WHERE id = @id", db))
             {
                 cmd.Parameters.AddWithValue("@id", id);
@@ -56,7 +56,7 @@ namespace ZinemaKudeaketa.Datuak
 
         public void HardDelete(int id, string izenburua)
         {
-            using (var db = DbKonexioa.Ireki())
+            using (var db = DBKonfig.Ireki())
             using (var cmd = new MySqlCommand("DELETE FROM pelikulak WHERE id = @id", db))
             {
                 cmd.Parameters.AddWithValue("@id", id);
@@ -71,7 +71,7 @@ namespace ZinemaKudeaketa.Datuak
             const string sql = @"INSERT INTO pelikulak (izenburua, eserleku_kopurua, portada, deskribapena)
                                  VALUES (@izenburua, @eserlekuak, @irudia, @deskribapena)";
 
-            using (var db = DbKonexioa.Ireki())
+            using (var db = DBKonfig.Ireki())
             using (var cmd = new MySqlCommand(sql, db))
             {
                 GehituParametroak(cmd, filma);
@@ -90,7 +90,7 @@ namespace ZinemaKudeaketa.Datuak
                                      deskribapena = @deskribapena
                                  WHERE id = @id";
 
-            using (var db = DbKonexioa.Ireki())
+            using (var db = DBKonfig.Ireki())
             using (var cmd = new MySqlCommand(sql, db))
             {
                 cmd.Parameters.AddWithValue("@id", filma.Id);
@@ -104,7 +104,7 @@ namespace ZinemaKudeaketa.Datuak
         private List<Filma> IrakurriZerrenda(string sql)
         {
             var zerrenda = new List<Filma>();
-            using (var db = DbKonexioa.Ireki())
+            using (var db = DBKonfig.Ireki())
             using (var cmd = new MySqlCommand(sql, db))
             using (var dr = cmd.ExecuteReader())
             {

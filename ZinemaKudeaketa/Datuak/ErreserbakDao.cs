@@ -9,7 +9,7 @@ namespace ZinemaKudeaketa.Datuak
     {
         public int Okupatutakoak(int filmaId)
         {
-            using (var db = DbKonexioa.Ireki())
+            using (var db = DBKonfig.Ireki())
             using (var cmd = new MySqlCommand("SELECT IFNULL(SUM(eserleku_kopurua), 0) FROM erreserbak WHERE pelikula_id = @id", db))
             {
                 cmd.Parameters.AddWithValue("@id", filmaId);
@@ -24,7 +24,7 @@ namespace ZinemaKudeaketa.Datuak
                 throw new InvalidOperationException("Erreserba bakoitzean 1 eta 5 eserleku artean aukeratu behar dira.");
             }
 
-            using (var db = DbKonexioa.Ireki())
+            using (var db = DBKonfig.Ireki())
             using (var tx = db.BeginTransaction())
             {
                 int edukiera = IrakurriEdukiera(db, tx, erreserba.FilmaId);

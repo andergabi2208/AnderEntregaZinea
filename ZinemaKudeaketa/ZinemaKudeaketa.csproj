@@ -95,7 +95,6 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Datuak\DbKonexioa.cs" />
     <Compile Include="Datuak\PelikulakDao.cs" />
     <Compile Include="Datuak\ErreserbakDao.cs" />
     <Compile Include="Modeloak\Filma.cs" />
@@ -123,7 +122,6 @@
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
     <None Include="packages.config" />
-    <None Include="ERANTZUNA.md" />
     <None Include="App.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
